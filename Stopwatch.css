@@ -1,0 +1,59 @@
+body{
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    background-color:whitesmoke;
+}
+
+#myH1{
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    color:black;
+    font-size: 6em;
+}
+
+#container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border: 2px solid;
+    border-radius: 10pt;
+    padding: 20px 25px;
+    background-color: white;
+}
+
+#display{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 5em;
+    margin: 20px 25px;
+}
+
+#controls button{
+    font-size: 2em;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin: 5pt;
+    cursor:pointer;
+    color: black;
+    border-radius: 15pt;
+    padding: 15pt;
+    border: 2px solid;
+    transition: background-color 0.2s;
+}
+#startBtn{
+    background-color: rgb(60, 200, 60) ;
+}
+#startBtn:hover{
+    background-color: rgb(49, 162, 49) ;
+}
+#stopBtn{
+    background-color: rgb(200, 60, 60) ;
+}
+#stopBtn:hover{
+    background-color: rgb(180, 53, 53) ;
+}
+#resetBtn{
+    background-color: rgb(236, 242, 72) ;
+}
+#resetBtn:hover{
+    background-color: rgb(222, 226, 86) ;
+}
